@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "note": "Starter list only. It is NOT complete. Import a maintained list for broader coverage.",
+  "categories": {
+    "adult": {
+      "label": "Adult content",
+      "domains": ["pornhub.com","xvideos.com","xnxx.com","xhamster.com","redtube.com","youporn.com","spankbang.com","tube8.com"]
+    }
+  }
+}

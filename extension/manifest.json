@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "SafeGuard",
+  "version": "0.1.0",
+  "description": "Accountability-based self-discipline. Protect your long-term decisions, even when motivation fades.",
+  "minimum_chrome_version": "110",
+  "permissions": ["storage", "declarativeNetRequest", "alarms", "notifications"],
+  "optional_host_permissions": ["http://*/*", "https://*/*"],
+  "background": { "service_worker": "src/background.js", "type": "module" },
+  "action": { "default_popup": "src/popup/popup.html", "default_title": "SafeGuard" },
+  "options_page": "src/options/options.html",
+  "web_accessible_resources": [
+    { "resources": ["src/pages/blocked.html"], "matches": ["http://*/*", "https://*/*"] }
+  ],
+  "icons": { "128": "icons/icon128.png" }
+}
